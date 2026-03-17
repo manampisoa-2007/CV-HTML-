@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV MANAMPISOA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Photo et Nom -->
+    <div class="header">
+        <img src="mnampy.jpg" alt="photo de profil" class="photo">
+        <h1>Manampisoa <br>RAZAFIMAHAFALY</br></h1>
+        <p>Étudiant de l'Ecole <br>de Management et d'Innovation <br>Technologique parcoure <br><em>informatique</em></p>
+    </div>
+
+    <!-- Informations -->
+    <div class="info">
+        <h2>Contact</h2>
+        <p>Téléphone : 0387295743</p>
+        <p>Email : razmanampy07@gmail.com</p>
+        <p>facebook:Manampisoa RAZAFIMAHAFALY</p>
+        <p>Adresse :SOANIERANA</p>
+    </div>
+    
+    <!-- Formation -->
+    <div class="section"> 
+        <h2>A propo</h2>
+        <p>je suis un étudiant motivé et interessé à l'informarique</p>
+    </div>
+
+    <!-- Formation -->
+    <div class="section">
+        <h2>Formation</h2>
+        <p>2025 : Baccalauréat</p>
+        <p>2022 : BEPC</p>
+    </div>
+
+    <!-- Compétences -->
+    <div class="section">
+        <h2>Compétences</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Excel</li>
+        </ul>
+    </div>
+
+    <!-- Langues -->
+    <div class="section">
+        <h2>Langues</h2>
+        <ul>
+            <li>Malagasy</li>
+            <li>Français</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html  
